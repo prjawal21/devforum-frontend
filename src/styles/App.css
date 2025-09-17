@@ -1,0 +1,35 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f6f8fa;
+}
+
+.main-content {
+  flex: 1;
+  min-height: calc(100vh - 140px); /* Account for header and footer */
+}
+
+/* Loading state for the entire app */
+.App .loading-container {
+  min-height: 60vh;
+}
+
+/* Global responsive adjustments */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    min-height: calc(100vh - 120px);
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    min-height: calc(100vh - 100px);
+  }
+}
